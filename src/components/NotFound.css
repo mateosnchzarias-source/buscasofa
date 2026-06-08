@@ -1,0 +1,28 @@
+.notfound-container {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.notfound-code {
+  font-size: 5rem;
+  margin: 0;
+  color: #c0392b;
+}
+
+.notfound-message {
+  font-size: 1.4rem;
+  margin: 0.5rem 0 1.5rem 0;
+}
+
+.notfound-home {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: #2c3e50;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.notfound-home:hover {
+  background: #1a252f;
+}
